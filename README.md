@@ -1,6 +1,8 @@
 # SectionOptimisationDistributedActors
 
 ![image](https://github.com/user-attachments/assets/3e5faa64-bda2-4cf4-aa9f-5feef1940e5d)
+<img width="1898" height="894" alt="image" src="https://github.com/user-attachments/assets/066ef77a-d28c-4969-86ae-c086d6ed3540" />
+<img width="1889" height="921" alt="image" src="https://github.com/user-attachments/assets/46717e60-2ac2-4e2d-9254-a4b2bc8bad8e" />
 
 A distributed steel‑beam cross‑section optimiser built on the **actor model** with [Microsoft Orleans](https://learn.microsoft.com/dotnet/orleans/).
 A genetic algorithm searches for the lightest I‑section (two flanges and a web) for a continuous multi‑span beam. Each candidate section is checked against an allowable stress limit and a set of geometry rules. The expensive parts of the work, the finite element (FEM) analysis and the fitness evaluation, are spread across a cluster of stateless worker silos that you can scale out.
